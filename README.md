@@ -1,25 +1,6 @@
-# AFRIN Commercial Business Management – customer-copy starter
+# AFRIN Full Accounting Commercial PWA — Party Ledger Build
+Includes customer and supplier master records, separate party ledger accounts, party-wise due summary, opening balances, sales/purchase/returns, receipts/payments, journal, ledger, trial balance, basic P&L and balance sheet, business branding, JSON backup/restore and offline PWA shell.
 
-## Included
-- Separate customer copy, browser-local data storage
-- Customer can change business name, address, contact details and logo
-- Product add/edit/delete; customer/supplier add/edit/delete
-- Sales and purchase entry, stock update, sales print-to-PDF
-- WhatsApp sharing is a manual workflow: save invoice as PDF, then attach it in WhatsApp
-- Expenses, simple management estimate, JSON backup and restore
-- PWA install/offline app shell
-- One-time licence owner/reference record
+Add each customer or supplier first in Customer / Supplier. Then enter sales against a customer and purchase against a supplier. Later receipts/payments must use the same party name. Party records with ledger postings cannot be deleted or renamed, to preserve accounting history.
 
-## Publish a separate copy for each customer
-1. Create a new private or public GitHub repository for the customer (prefer private if your plan allows Pages access appropriate to your needs; otherwise use another hosting provider).
-2. Upload all files from this folder to the repository root.
-3. Settings -> Pages -> Deploy from branch -> main -> /root -> Save.
-4. Give the customer the published HTTPS URL and installation guide.
-5. Customer opens Business Settings, enters their business profile and uploads logo.
-6. Customer data is stored in that browser/device. Ask customer to export backups regularly.
-
-## One-time licence
-This starter records licence owner/reference only. It does NOT technically prevent copying or unauthorized reuse. A client-side HTML/JS app cannot securely enforce a paid licence by itself. For stronger licence enforcement, use a server-side activation service or distribute signed builds and manage customer licences contractually.
-
-## Important limitations before commercial sale
-This is a commercial starter/demo, not a production-ready accounting package. Sales/purchase transaction editing is intentionally disabled because changing old transactions must safely reverse and recalculate stock and balances. GST tax calculation/returns, multi-device cloud sync, staff roles, audit logs, payment ledger, secure licensing, and automatic PDF file attachment to WhatsApp are not implemented. Invoice prints through the browser; user saves as PDF and attaches manually in WhatsApp. The invoice wording says GST is not charged; have local tax professional verify the business's obligations and invoice wording before use.
+Important: This remains an initial prototype, not production-ready or certified accounting software. It uses browser localStorage and requires manual backups. It does not yet include item-wise stock, invoice line items, GST, bank reconciliation, audit trail, user login, secure licence activation, cloud backup, robust transaction reversal/edit, or verified fiscal-year closing. Test all opening balances and financial reports with an accountant before commercial sale.
